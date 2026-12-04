@@ -1,1 +1,1 @@
-# n8n-email-calendar-assistant
+![Workflow](workflow.png)
